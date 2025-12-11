@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&family=Stack+Sans+Notch:wght@200..700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    color: #222; 
+}
+
+header, section, footer {
+    padding: 80px 40px;
+    font-family: "Stack Sans Notch", sans-serif;
+}
+header {
+    background: #f2f4f7;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    font-family: "Russo One", sans-serif;
+}
+nav a {
+    text-decoration: none;
+    color: #222;
+    font-weight: bold;
+    transition: 0.3s;
+    font-family: "Russo One", sans-serif;
+}
+nav a:hover {
+    color: #0077ff;
+}
+
+.novinka {
+    display: flex;   
+    gap: 40px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.novinka-text{
+    font-family: "Russo One", sans-serif;
+}
+.novinka img {
+    width: 50%;
+}
+.novinka img:hover {
+    transform: scale(1.03);
+}
+
+.kartochki {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+}
+h1{
+    text-align: center;
+    font-family: "Russo One", sans-serif;
+}
+.aks-kartochka{
+    position: relative;
+    display: inline-block;
+}
+.aks-kartochka la{
+    position: absolute;
+    top:90%;
+    left: 30%;
+    font-family: "Stack Sans Notch", sans-serif;
+    color: white;
+    font-size: 30px;
+}
+.aks-kartochka al{
+    position: absolute;
+    top:50%;
+    left: 70%;
+    font-family: "Stack Sans Notch", sans-serif;
+    color: white;
+    font-size: 30px;
+}
+.aks-kartochka laa{
+    position: absolute;
+    top:90%;
+    left: 38%;
+    font-family: "Stack Sans Notch", sans-serif;
+    color: white;
+    font-size: 30px;
+}
+.aks-kartochka img{
+    width: 600px;
+    height: 500px;
+}
+.aks-kartochka:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(211, 7, 7, 0.904);
+}
+
+
+
+.about {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    font-size: 30px;
+}
+.about img {
+    width: 50%;
+    border-radius: 10px;
+}
+
+.drugoe {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+}
+
+.drugoe-kartochka{
+    position: relative;
+    display: inline-block;
+}
+.drugoe-kartochka la{
+    position: absolute;
+    top:90%;
+    left: 37%;
+    font-family: "Stack Sans Notch", sans-serif;
+    color: white;
+    font-size: 30px;
+    text-shadow: 
+    -1px -1px 0 #111, 
+     1px -1px 0 #111, 
+    -1px  1px 0 #111, 
+     1px  1px 0 #111;
+}
+.drugoe-kartochka al{
+    position: absolute;
+    top:30%;
+    left: 70%;
+    font-family: "Stack Sans Notch", sans-serif;
+    color: white;
+    font-size: 30px;
+    text-shadow: 
+    -1px -1px 0 #111, 
+     1px -1px 0 #111, 
+    -1px  1px 0 #111, 
+     1px  1px 0 #111; 
+}
+.drugoe-kartochka laa{
+    position: absolute;
+    top:90%;
+    left: 37%;
+    font-family: "Stack Sans Notch", sans-serif;
+    color: white;
+    font-size: 30px;
+    text-shadow: 
+    -1px -1px 0 #111, 
+     1px -1px 0 #111, 
+    -1px  1px 0 #111, 
+     1px  1px 0 #111;
+}
+.drugoe-kartochka img{
+    width: 600px;
+    height: 500px;
+}
+.drugoe-kartochka:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(211, 7, 7, 0.904);
+}
+
+.contact {
+    display: flex;
+    justify-content: space-around;
+}
+.contact la{
+    font-size: 14px;
+    margin-top: 5px;
+    color: #333;
+}
+.contact-kartochka{
+    display: flex;
+    flex-direction: column; /* ставим элементы вертикально */
+    align-items: center;    /* выравниваем по центру горизонтально */
+    gap: 10px;    
+}
+.contact-kartochka:hover{
+    transform: translateY(-5px);
+}
+.contact-kartochka la{
+    font-family: "Russo One", sans-serif;
+    font-size: large;
+}
+
+footer {
+    background: #111;
+    color: #eee;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+yeyo ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    font-family: "Russo One", sans-serif;
+}
+yeyo a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    transition: 0.3s;
+    font-family: "Russo One", sans-serif;
+}
+yeyo a:hover {
+    color: #0077ff;
+}
